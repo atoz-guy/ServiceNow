@@ -58,7 +58,7 @@ Certs show what I know. These show what I can build. They live in [PDI-Labs-and-
 | [Forward-Deployed-Identity-Security](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Forward-Deployed-Identity-Security) | CyberArk and Entra connected to ServiceNow access requests and approvals |
 | [SOC-Defensive-Labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/SOC-Defensive-Labs) | The kind of incidents SIR is built to track |
 | [Service-Desk-Labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Service-Desk-Labs) | The ticket lifecycle ServiceNow is built on |
-| [ai-agentic-security-roadmap](https://github.com/atoz-guy/ai-agentic-security-roadmap) | Hands-on OWASP, API, IAM, PAM and AI agent labs; ServiceNow enforces the controls they teach |
+| [ai-agentic-security-roadmap](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Roadmaps/AI-Agentic-Security-Roadmap) | Hands-on OWASP, API, IAM, PAM and AI agent labs; ServiceNow enforces the controls they teach |
 
 ---
 
