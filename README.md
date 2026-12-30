@@ -15,7 +15,7 @@ More on how I think about GRC: [How I see it](https://github.com/atoz-guy/GRC-Go
 | Cert | Passed | What it taught me | Folder |
 |---|---|---|---|
 | ✅ **CSA** Certified System Administrator | June 2026 | Platform fundamentals, tables, data relationships and core workflow automation | [01-ServiceNow-CSA](01-ServiceNow-CSA) |
-| ✅ **CIS-RC** Risk and Compliance | July 2026 | Turning messy business risk into a working GRC setup: policies, compliance tracking and risk registers as automated IRM workflows | [02-ServiceNow-CIS-RC](02-ServiceNow-CIS-RC) |
+| ✅ **CIS-RC** Risk and Compliance | June 2026 | Turning messy business risk into a working GRC setup: policies, compliance tracking and risk registers as automated IRM workflows | [02-ServiceNow-CIS-RC](02-ServiceNow-CIS-RC) |
 | ✅ **CIS-DF** Data Foundations | Oct 2026 | The CMDB and data model, and keeping platform data clean and trustworthy | [03-ServiceNow-CIS-DF](03-ServiceNow-CIS-DF) |
 | ✅ **CIS-SIR** Security Incident Response | Oct 2026 | Incident workflows that detect, track and close security incidents | [04-ServiceNow-CIS-SIR](04-ServiceNow-CIS-SIR) |
 | ✅ **CIS-VR** Vulnerability Response | Oct 2026 | Turning scanner findings into prioritized, trackable remediation work | [05-ServiceNow-CIS-VR](05-ServiceNow-CIS-VR) |

@@ -1,6 +1,6 @@
 # ✅ ServiceNow CIS-RC (Risk & Compliance) 
 
-Passed: July 2026
+Passed: June 2026
 
 ## The Goal
 Master the compliance logic.
